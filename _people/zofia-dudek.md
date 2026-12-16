@@ -7,7 +7,7 @@ academic_title: "BA/MS in Biomedical Data Science, Stanford University"
 description: "Zofia completed a BA/MS in Biomedical Data Science at Stanford. She is currently an Associate Computational Biologist in the Park Lab."
 layout: person
 status: "Active Member"
-image: ./img/ablank-profile-picture.jpg
+image: ./img/zofia-dudek.jpg
 hide_footer: true
 position_category: Staff Scientists and Software Engineers
 ---
